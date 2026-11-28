@@ -2,15 +2,16 @@
 
 _Last updated: 28 November 2026_
 
-Sookshm ("the app") compresses and resizes photos, signatures, PDFs and videos on your phone.
+Sookshm ("the app") compresses, resizes, edits and scans photos, signatures, PDFs, videos and audio on your phone.
 
 ## Your files stay on your device
-All processing happens on your device. The app has no accounts and no backend, and it never uploads your photos, signatures, PDFs, videos or any other file. Temporary working copies are kept in the app's private storage and deleted when a job ends.
+All processing happens on your device. The app has no accounts and no backend, and it never uploads your photos, signatures, scans, PDFs, videos, audio or any other file. Temporary working copies are kept in the app's private storage and deleted when a job ends.
 
 ## Permissions
-- **Camera:** only when you choose to take a photo inside the app. Pictures are not sent anywhere.
+- **Camera:** only when you choose to take a photo or scan a document. Pictures are not sent anywhere.
 - **Microphone:** only when you tap Record for a voice-over in the video editor, and only while it is recording. The recording is saved in the app's private storage as part of your project and is never uploaded. You can turn the permission off in Android settings at any time.
-- **Photos and files:** you pick files with the Android system picker. The app does not request broad storage or media access.
+- **Photos and files:** you pick photos, videos and documents with the Android system picker. The app does not ask for access to all your photos, videos or files.
+- **Music (optional):** only when you open the music list in the video editor (Choose music), the app asks to read the audio files on your phone so it can list them (Android calls this "Music and audio"; on older versions, storage). The list and the track you pick stay on your phone. You can refuse and browse for a file instead, or turn the permission off in Android settings at any time.
 - When saving, location data (EXIF GPS in photos, location tags in videos) is removed from the output by default.
 
 ## Third-party services
@@ -23,7 +24,8 @@ Only the services below receive any data from the app, and none of it is your fi
   - **Analytics** receives which screens are opened and general usage counts. It is switched off until you give consent where consent is required, and it never includes your files, file names or content.
   - **Cloud Messaging** delivers notifications from us (for example news about a new version). It uses a token that identifies the app on your phone, and your app language so we can send the right language. You can turn notifications off in Android settings at any time; the app asks for the permission once on Android 13 and later.
   See Google's privacy policy: https://policies.google.com/privacy and https://firebase.google.com/support/privacy
-- **Google ML Kit** cuts out the subject of a photo when you use Cutout in the editors. Your photos are processed on your phone and are not sent anywhere. ML Kit does send Google diagnostic and usage data, such as your phone model and Android version, the app's name and version, an identifier for this installation that is not meant to identify you or your device, performance figures and error codes. Google uses it for diagnostics and usage analytics. See https://developers.google.com/ml-kit/android-data-disclosure
+- **Google ML Kit** runs the document scanner (Scan) and cuts out the subject of a photo when you use Cutout in the editors. Your photos and scans are processed on your phone and are not sent anywhere. The scanner screen and its models are provided by Google Play services and may be downloaded the first time you use them. ML Kit does send Google diagnostic and usage data, such as your phone model and Android version, the app's name and version, an identifier for this installation that is not meant to identify you or your device, performance figures and error codes. Google uses it for diagnostics and usage analytics. See https://developers.google.com/ml-kit/android-data-disclosure
+- **Google Play ratings:** the app may ask Google Play to show its rating window. If you rate or review the app there, that goes to Google Play; the app is not told what you chose or wrote.
 - Payments are processed by Google Play. The app never sees your payment details.
 
 Data sent to these services is encrypted in transit. We do not sell your data.
