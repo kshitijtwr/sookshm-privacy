@@ -1,6 +1,6 @@
 # Sookshm Privacy Policy
 
-_Last updated: 26 December 2026_
+_Last updated: 2 January 2027_
 
 Sookshm ("the app") compresses, resizes, edits and scans photos, signatures, PDFs, videos and audio, and makes and opens zip files, on your phone.
 
@@ -9,9 +9,10 @@ All processing happens on your device. The app has no accounts and no backend, a
 
 ## Permissions
 - **Camera:** only when you choose to take a photo or scan a document. Pictures are not sent anywhere.
-- **Microphone:** only when you tap Record for a voice-over in the video editor, and only while it is recording. The recording is saved in the app's private storage as part of your project and is never uploaded. You can turn the permission off in Android settings at any time.
+- **Microphone:** only when you tap Record, in the voice recorder or for a voice-over in the video editor, and only while it is recording. A recording stays in the app's private storage until you save or share it (a voice-over is part of your project) and is never uploaded. You can turn the permission off in Android settings at any time.
 - **Photos and files:** you pick photos, videos and documents with the Android system picker. The app does not ask for access to all your photos, videos or files. You can also send files to Sookshm from another app's Share menu; only the files you share are read, and they are processed on your phone like picked ones.
-- **Music (optional):** only when you open the music list in the video editor (Choose music), the app asks to read the audio files on your phone so it can list them (Android calls this "Music and audio"; on older versions, storage). The list and the track you pick stay on your phone. You can refuse and browse for a file instead, or turn the permission off in Android settings at any time.
+- **Music (optional):** only when you open a music list (Choose music in the video editor, or My music in the audio tools), the app asks to read the audio files on your phone so it can list them (Android calls this "Music and audio"; on older versions, storage). The list and the track you pick stay on your phone. You can refuse and browse for a file instead, or turn the permission off in Android settings at any time.
+- **Modify system settings (optional):** only when you tap Set as in the ringtone maker, to make your sound the phone's ringtone, alarm or notification sound. Sookshm changes nothing else, and saving a sound works without it.
 - **Text to speech:** the text you type in the video editor is given to your phone's own text-to-speech engine to make the sound, using voices that work offline. Sookshm does not send it anywhere.
 - When saving, location data (EXIF GPS in photos, location tags in videos) is removed from the output by default.
 
